@@ -1,0 +1,565 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T10:50:37.800046+00:00",
+  "title": "Design System: mapbR",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "primary",
+        "displayName": "Press Ink",
+        "tonalRamp": [
+          "oklch(15% 0.002 90)",
+          "oklch(25% 0.002 90)",
+          "oklch(36% 0.003 90)",
+          "oklch(48% 0.004 90)",
+          "oklch(60% 0.004 90)",
+          "oklch(72% 0.003 90)",
+          "oklch(84% 0.003 90)",
+          "oklch(95% 0.002 90)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Sheet White",
+        "tonalRamp": [
+          "oklch(15% 0.000 95)",
+          "oklch(25% 0.000 95)",
+          "oklch(36% 0.000 95)",
+          "oklch(48% 0.000 95)",
+          "oklch(60% 0.000 95)",
+          "oklch(72% 0.000 95)",
+          "oklch(84% 0.000 95)",
+          "oklch(95% 0.000 95)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Atlas Paper",
+        "tonalRamp": [
+          "oklch(15% 0.009 95)",
+          "oklch(25% 0.012 95)",
+          "oklch(36% 0.016 95)",
+          "oklch(48% 0.018 95)",
+          "oklch(60% 0.019 95)",
+          "oklch(72% 0.016 95)",
+          "oklch(84% 0.013 95)",
+          "oklch(95% 0.009 95)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline Rule",
+        "tonalRamp": [
+          "oklch(15% 0.014 95)",
+          "oklch(25% 0.019 95)",
+          "oklch(36% 0.023 95)",
+          "oklch(48% 0.028 95)",
+          "oklch(60% 0.028 95)",
+          "oklch(72% 0.024 95)",
+          "oklch(84% 0.019 95)",
+          "oklch(95% 0.014 95)"
+        ]
+      },
+      "input-stroke": {
+        "role": "neutral",
+        "displayName": "Field Stroke",
+        "tonalRamp": [
+          "oklch(15% 0.016 95)",
+          "oklch(25% 0.022 95)",
+          "oklch(36% 0.027 95)",
+          "oklch(48% 0.032 95)",
+          "oklch(60% 0.033 95)",
+          "oklch(72% 0.028 95)",
+          "oklch(84% 0.022 95)",
+          "oklch(95% 0.016 95)"
+        ]
+      },
+      "muted-ink": {
+        "role": "neutral",
+        "displayName": "Faded Ink",
+        "tonalRamp": [
+          "oklch(15% 0.014 90)",
+          "oklch(25% 0.019 90)",
+          "oklch(36% 0.023 90)",
+          "oklch(48% 0.028 90)",
+          "oklch(60% 0.028 90)",
+          "oklch(72% 0.024 90)",
+          "oklch(84% 0.019 90)",
+          "oklch(95% 0.014 90)"
+        ]
+      },
+      "destructive": {
+        "role": "error",
+        "displayName": "Error Red",
+        "tonalRamp": [
+          "oklch(15% 0.083 27)",
+          "oklch(25% 0.112 27)",
+          "oklch(36% 0.140 27)",
+          "oklch(48% 0.166 27)",
+          "oklch(60% 0.170 27)",
+          "oklch(72% 0.144 27)",
+          "oklch(84% 0.115 27)",
+          "oklch(95% 0.083 27)"
+        ]
+      },
+      "map-land": {
+        "role": "atlas",
+        "displayName": "Block Yellow Land",
+        "tonalRamp": [
+          "oklch(15% 0.041 96)",
+          "oklch(25% 0.056 96)",
+          "oklch(36% 0.070 96)",
+          "oklch(48% 0.083 96)",
+          "oklch(60% 0.085 96)",
+          "oklch(72% 0.072 96)",
+          "oklch(84% 0.057 96)",
+          "oklch(95% 0.041 96)"
+        ]
+      },
+      "map-water": {
+        "role": "atlas",
+        "displayName": "Flat Water",
+        "tonalRamp": [
+          "oklch(15% 0.028 225)",
+          "oklch(25% 0.037 225)",
+          "oklch(36% 0.047 225)",
+          "oklch(48% 0.055 225)",
+          "oklch(60% 0.057 225)",
+          "oklch(72% 0.048 225)",
+          "oklch(84% 0.038 225)",
+          "oklch(95% 0.028 225)"
+        ]
+      },
+      "map-park": {
+        "role": "atlas",
+        "displayName": "Park Sage",
+        "tonalRamp": [
+          "oklch(15% 0.028 125)",
+          "oklch(25% 0.037 125)",
+          "oklch(36% 0.047 125)",
+          "oklch(48% 0.055 125)",
+          "oklch(60% 0.057 125)",
+          "oklch(72% 0.048 125)",
+          "oklch(84% 0.038 125)",
+          "oklch(95% 0.028 125)"
+        ]
+      },
+      "map-casing": {
+        "role": "atlas",
+        "displayName": "Street Casing",
+        "tonalRamp": [
+          "oklch(15% 0.037 95)",
+          "oklch(25% 0.050 95)",
+          "oklch(36% 0.062 95)",
+          "oklch(48% 0.074 95)",
+          "oklch(60% 0.076 95)",
+          "oklch(72% 0.064 95)",
+          "oklch(84% 0.051 95)",
+          "oklch(95% 0.037 95)"
+        ]
+      },
+      "map-label": {
+        "role": "atlas",
+        "displayName": "Atlas Lettering",
+        "tonalRamp": [
+          "oklch(15% 0.014 90)",
+          "oklch(25% 0.019 90)",
+          "oklch(36% 0.023 90)",
+          "oklch(48% 0.028 90)",
+          "oklch(60% 0.028 90)",
+          "oklch(72% 0.024 90)",
+          "oklch(84% 0.019 90)",
+          "oklch(95% 0.014 90)"
+        ]
+      },
+      "map-district-label": {
+        "role": "atlas",
+        "displayName": "District Lettering",
+        "tonalRamp": [
+          "oklch(15% 0.013 85)",
+          "oklch(25% 0.018 85)",
+          "oklch(36% 0.022 85)",
+          "oklch(48% 0.026 85)",
+          "oklch(60% 0.027 85)",
+          "oklch(72% 0.023 85)",
+          "oklch(84% 0.018 85)",
+          "oklch(95% 0.013 85)"
+        ],
+        "canonical": "#3A3325 fill, halo rgba(242,231,174,0.92) 4.5px"
+      },
+      "map-water-label": {
+        "role": "atlas",
+        "displayName": "Deep Water Lettering",
+        "tonalRamp": [
+          "oklch(15% 0.037 235)",
+          "oklch(25% 0.050 235)",
+          "oklch(36% 0.062 235)",
+          "oklch(48% 0.074 235)",
+          "oklch(60% 0.076 235)",
+          "oklch(72% 0.064 235)",
+          "oklch(84% 0.051 235)",
+          "oklch(95% 0.037 235)"
+        ]
+      },
+      "pin-1": {
+        "role": "data",
+        "displayName": "Pin White (1)",
+        "tonalRamp": [
+          "oklch(15% 0.000 95)",
+          "oklch(25% 0.000 95)",
+          "oklch(36% 0.000 95)",
+          "oklch(48% 0.000 95)",
+          "oklch(60% 0.000 95)",
+          "oklch(72% 0.000 95)",
+          "oklch(84% 0.000 95)",
+          "oklch(95% 0.000 95)"
+        ]
+      },
+      "pin-2-4": {
+        "role": "data",
+        "displayName": "Pin Yellow (2-4)",
+        "tonalRamp": [
+          "oklch(15% 0.073 85)",
+          "oklch(25% 0.100 85)",
+          "oklch(36% 0.124 85)",
+          "oklch(48% 0.147 85)",
+          "oklch(60% 0.151 85)",
+          "oklch(72% 0.128 85)",
+          "oklch(84% 0.102 85)",
+          "oklch(95% 0.073 85)"
+        ]
+      },
+      "pin-5-9": {
+        "role": "data",
+        "displayName": "Pin Orange (5-9)",
+        "tonalRamp": [
+          "oklch(15% 0.078 58)",
+          "oklch(25% 0.106 58)",
+          "oklch(36% 0.132 58)",
+          "oklch(48% 0.157 58)",
+          "oklch(60% 0.161 58)",
+          "oklch(72% 0.136 58)",
+          "oklch(84% 0.108 58)",
+          "oklch(95% 0.078 58)"
+        ]
+      },
+      "pin-10-24": {
+        "role": "data",
+        "displayName": "Pin Red (10-24)",
+        "tonalRamp": [
+          "oklch(15% 0.092 28)",
+          "oklch(25% 0.125 28)",
+          "oklch(36% 0.155 28)",
+          "oklch(48% 0.184 28)",
+          "oklch(60% 0.189 28)",
+          "oklch(72% 0.160 28)",
+          "oklch(84% 0.128 28)",
+          "oklch(95% 0.092 28)"
+        ]
+      },
+      "pin-25-plus": {
+        "role": "data",
+        "displayName": "Pin Oxblood (25+)",
+        "tonalRamp": [
+          "oklch(15% 0.073 24)",
+          "oklch(25% 0.100 24)",
+          "oklch(36% 0.124 24)",
+          "oklch(48% 0.147 24)",
+          "oklch(60% 0.151 24)",
+          "oklch(72% 0.128 24)",
+          "oklch(84% 0.102 24)",
+          "oklch(95% 0.073 24)"
+        ]
+      },
+      "pinhole": {
+        "role": "data",
+        "displayName": "Pinhole Brown",
+        "tonalRamp": [
+          "oklch(15% 0.011 90)",
+          "oklch(25% 0.016 90)",
+          "oklch(36% 0.019 90)",
+          "oklch(48% 0.023 90)",
+          "oklch(60% 0.024 90)",
+          "oklch(72% 0.020 90)",
+          "oklch(84% 0.016 90)",
+          "oklch(95% 0.011 90)"
+        ],
+        "canonical": "rgb(43,38,24) at alpha 0.60/0.48/0.38/0.29/0.21/0.14 by age band"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Atlas Clock",
+        "purpose": "Current time in the legend (104px); 44px on the phone time card."
+      },
+      "headline": {
+        "displayName": "Atlas Count",
+        "purpose": "The minute's count beside its unit line."
+      },
+      "title": {
+        "displayName": "Atlas Title",
+        "purpose": "Wordmark and sheet titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Controls, list rows, popups."
+      },
+      "body-long": {
+        "displayName": "Body Long",
+        "purpose": "Guide prose, max 60ch."
+      },
+      "label": {
+        "displayName": "Section Label",
+        "purpose": "Legend section heads; 600 for buttons and selects."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Unit lines, hints, credits, hour ticks."
+      },
+      "grid-letter": {
+        "displayName": "Grid Letter",
+        "purpose": "Map margin letters and numbers; square-code chips."
+      },
+      "map-district": {
+        "displayName": "District Lettering",
+        "purpose": "Borough and district names on the pin canvas above the pins: condensed 700, 13-22px by zoom, 0.42em tracking, hidden above zoom 15. Whole labels only: dropped, never clipped, on collision with another district, a data-map-obstacle overlay (phone time card, zoom stack), the map edge or the 18px margin index."
+      }
+    },
+    "shadows": [
+      {
+        "name": "map-control",
+        "value": "0 2px 6px rgba(26,26,26,0.12)",
+        "purpose": "Zoom stack over the map."
+      },
+      {
+        "name": "map-card",
+        "value": "0 4px 12px rgba(26,26,26,0.14)",
+        "purpose": "Phone time card over the map."
+      },
+      {
+        "name": "map-popup",
+        "value": "0 6px 16px rgba(26,26,26,0.16)",
+        "purpose": "Pin popup."
+      },
+      {
+        "name": "pin-shadow",
+        "value": "canvas disc rgba(59,47,18,0.42), blur 1.2px, offset 1.2px 2px at rest",
+        "purpose": "One soft shadow under every pin head; slides in and tightens during the drop."
+      }
+    ],
+    "motion": [
+      {
+        "name": "pin-drop",
+        "value": "11px fall, cubic ease-out 1-(1-p)^3; 85% of tick clamped 90-300ms during play, 240ms paused",
+        "purpose": "Arriving pins fall into place while the shadow tightens and opacity rises. The one authored move."
+      },
+      {
+        "name": "pin-drop-first",
+        "value": "520ms drop, staggered across 900ms",
+        "purpose": "First pinning of a newly loaded dataset."
+      },
+      {
+        "name": "pin-drop-stagger",
+        "value": "up to 60ms per window",
+        "purpose": "Spreads landings so a tick reads as many pins, not one block."
+      },
+      {
+        "name": "list-reorder",
+        "value": "0.28s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Busiest-square rows slide to new ranks. Functional only."
+      },
+      {
+        "name": "map-fit",
+        "value": "900ms, non-essential",
+        "purpose": "Flying to a square or a loaded dataset's bounds."
+      },
+      {
+        "name": "press",
+        "value": "scale(1.04) hover, scale(0.95) active",
+        "purpose": "Play button feedback."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "drops 0ms, no stagger, no list layout animation, no autoplay, CSS transitions 1ms",
+        "purpose": "Everything swaps instantly."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px",
+        "purpose": "Button labels appear beside icons; hour-total flag shows."
+      },
+      {
+        "name": "md",
+        "value": "768px",
+        "purpose": "Dataset switch and text nav in the top bar; timeline goes side by side at 144px."
+      },
+      {
+        "name": "lg",
+        "value": "1024px",
+        "purpose": "Legend panel joins the frame at 360px; the floating time card and legend sheet retire."
+      }
+    ],
+    "mapLettering": [
+      {
+        "name": "district",
+        "value": "condensed 700, 13-22px, 0.42em, #3A3325, 4.5px land halo at 0.92",
+        "purpose": "Boroughs and districts; canvas, above pins; whole labels only, avoiding other districts, data-map-obstacle overlays, the map edge and the margin index."
+      },
+      {
+        "name": "city",
+        "value": "condensed 700, 12-15px, 0.26em, map-label at 0.75",
+        "purpose": "City names, below pins."
+      },
+      {
+        "name": "town",
+        "value": "condensed 600, 11px, 0.18em, map-label at 0.70",
+        "purpose": "Towns and villages."
+      },
+      {
+        "name": "neighbourhood",
+        "value": "condensed 600, 11-13px, 0.16em, map-label at 0.82",
+        "purpose": "Neighbourhoods and quarters."
+      },
+      {
+        "name": "water",
+        "value": "condensed 500 italic, 12px, 0.08em, map-water-label on water halo",
+        "purpose": "Water names, line and point."
+      },
+      {
+        "name": "street",
+        "value": "condensed 450, 10.5px, #6B6248 on white halo",
+        "purpose": "Street names along lines."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ink-filled action in the top bar, e.g. Share.",
+      "html": "<button class=\"ds-btn-primary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71\"/><path d=\"M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71\"/></svg>Share</button>",
+      "css": ":host{--ink:#1a1a1a;--paper:#f2efe4;--rule:#e2ddcb;--input:#cfc9b2;--muted-foreground:#5a5444;--map-land:#f2e7ae;--radius:0.4rem}.ds-btn-primary{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px;border:1px solid transparent;border-radius:var(--radius);background:var(--ink);color:#fff;font:600 14px/1 'Archivo Variable', Archivo, system-ui, sans-serif;cursor:pointer;transition:background .15s}.ds-btn-primary:hover{background:rgb(26 26 26 / .8)}.ds-btn-primary:active{transform:translateY(1px)}.ds-btn-primary:focus-visible{outline:2px solid var(--ink);outline-offset:2px}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "White button with a 1px ink border in the top bar, e.g. Bring your data.",
+      "html": "<button class=\"ds-btn-outline\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><polyline points=\"17 8 12 3 7 8\"/><line x1=\"12\" x2=\"12\" y1=\"3\" y2=\"15\"/></svg>Bring your data</button>",
+      "css": ":host{--ink:#1a1a1a;--paper:#f2efe4;--rule:#e2ddcb;--input:#cfc9b2;--muted-foreground:#5a5444;--map-land:#f2e7ae;--radius:0.4rem}.ds-btn-outline{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px;border:1px solid var(--ink);border-radius:var(--radius);background:#fff;color:var(--ink);font:600 14px/1 'Archivo Variable', Archivo, system-ui, sans-serif;cursor:pointer;transition:background .15s}.ds-btn-outline:hover{background:var(--paper)}.ds-btn-outline:focus-visible{outline:2px solid var(--ink);outline-offset:2px}"
+    },
+    {
+      "name": "Play Button",
+      "kind": "button",
+      "refersTo": "play-button",
+      "description": "The app's primary action: plays or pauses the day.",
+      "html": "<button class=\"ds-play\" aria-label=\"Play the day\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><polygon points=\"7 4 20 12 7 20 7 4\"/></svg></button>",
+      "css": ":host{--ink:#1a1a1a;--paper:#f2efe4;--rule:#e2ddcb;--input:#cfc9b2;--muted-foreground:#5a5444;--map-land:#f2e7ae;--radius:0.4rem}.ds-play{display:grid;place-items:center;width:52px;height:52px;border:0;border-radius:9999px;background:var(--ink);color:#fff;cursor:pointer;transition:transform .15s}.ds-play svg{margin-left:2px}.ds-play:hover{transform:scale(1.04)}.ds-play:active{transform:scale(.95)}.ds-play:focus-visible{outline:2px solid var(--ink);outline-offset:2px}"
+    },
+    {
+      "name": "Section Nav",
+      "kind": "nav",
+      "refersTo": "nav-tab-active",
+      "description": "Map and Guide text tabs in the top bar.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\">Map</a><a href=\"#\">Guide</a></nav>",
+      "css": ":host{--ink:#1a1a1a;--paper:#f2efe4;--rule:#e2ddcb;--input:#cfc9b2;--muted-foreground:#5a5444;--map-land:#f2e7ae;--radius:0.4rem}.ds-nav{display:flex;gap:4px}.ds-nav a{padding:6px 10px;border-radius:calc(var(--radius)*.8);font:600 14px/1.2 'Archivo Variable', Archivo, system-ui, sans-serif;color:var(--muted-foreground);text-decoration:none}.ds-nav a:hover{background:var(--paper);color:var(--ink)}.ds-nav a[aria-current]{background:var(--paper);color:var(--ink)}.ds-nav a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Field-stroke input used in the data sheet.",
+      "html": "<input class=\"ds-input\" placeholder=\"https://example.com/data.csv\" />",
+      "css": ":host{--ink:#1a1a1a;--paper:#f2efe4;--rule:#e2ddcb;--input:#cfc9b2;--muted-foreground:#5a5444;--map-land:#f2e7ae;--radius:0.4rem}.ds-input{height:32px;width:260px;padding:4px 10px;border:1px solid var(--input);border-radius:var(--radius);background:#fff;color:var(--ink);font:400 14px/1.4 'Archivo Variable', Archivo, system-ui, sans-serif}.ds-input::placeholder{color:var(--muted-foreground)}.ds-input:focus-visible{border-color:var(--ink);box-shadow:0 0 0 3px rgb(26 26 26 / .5);outline:2px solid var(--ink);outline-offset:2px}"
+    },
+    {
+      "name": "Square Code Chip",
+      "kind": "chip",
+      "refersTo": "grid-code-chip",
+      "description": "Atlas grid reference (letter + number) for a map square.",
+      "html": "<span class=\"ds-code\">E5</span>",
+      "css": ":host{--ink:#1a1a1a;--paper:#f2efe4;--rule:#e2ddcb;--input:#cfc9b2;--muted-foreground:#5a5444;--map-land:#f2e7ae;--radius:0.4rem}.ds-code{display:inline-block;width:26px;padding:1px 0;border:1px solid var(--ink);border-radius:3px;text-align:center;font:700 11px/1.3 'Archivo Variable', Archivo, system-ui, sans-serif;color:var(--ink)}"
+    },
+    {
+      "name": "Busiest Squares",
+      "kind": "custom",
+      "refersTo": "legend-panel",
+      "description": "Ranked rows in the legend; a row flies the map to its square.",
+      "html": "<ol class=\"ds-squares\"><li><button><span class=\"ds-sq\">E5</span><span>Bedford-Stuyvesant</span><b>421</b></button></li><li><button><span class=\"ds-sq\">D4</span><span>Greenwich Village</span><b>388</b></button></li><li><button><span class=\"ds-sq\">E3</span><span>East Harlem</span><b>354</b></button></li></ol>",
+      "css": ":host{--ink:#1a1a1a;--paper:#f2efe4;--rule:#e2ddcb;--input:#cfc9b2;--muted-foreground:#5a5444;--map-land:#f2e7ae;--radius:0.4rem}.ds-squares{list-style:none;margin:0;padding:0;width:310px;font:400 14px/1.4 'Archivo Variable', Archivo, system-ui, sans-serif;font-variant-numeric:tabular-nums;color:var(--ink)}.ds-squares button{display:grid;grid-template-columns:34px 1fr auto;align-items:center;width:100%;height:36px;padding:0;border:0;border-bottom:1px solid var(--rule);background:#fff;text-align:left;font:inherit;color:inherit;cursor:pointer}.ds-squares button:hover,.ds-squares button:focus-visible{background:var(--paper);outline:none}.ds-squares b{font-size:15px}.ds-sq{width:26px;padding:1px 0;border:1px solid var(--ink);border-radius:3px;text-align:center;font-size:11px;font-weight:700}"
+    },
+    {
+      "name": "Legend Readout",
+      "kind": "card",
+      "refersTo": "legend-panel",
+      "description": "The condensed clock and minute count at the head of the legend.",
+      "html": "<div class=\"ds-readout\"><span class=\"ds-time\">18:40</span><p class=\"ds-sub\">6:40 pm · 1 min step</p><div class=\"ds-count\"><b>3,573</b><span>complaints at this minute<br>across 2013–15</span></div></div>",
+      "css": ":host{--ink:#1a1a1a;--paper:#f2efe4;--rule:#e2ddcb;--input:#cfc9b2;--muted-foreground:#5a5444;--map-land:#f2e7ae;--radius:0.4rem}.ds-readout{width:312px;padding:20px 24px;background:#fff;border-left:1px solid var(--ink);color:var(--ink);font-family:'Archivo Variable', Archivo, system-ui, sans-serif;font-variant-numeric:tabular-nums}.ds-time{display:block;font-size:104px;font-weight:800;font-stretch:68%;letter-spacing:-.015em;line-height:.82}.ds-sub{margin:10px 0 20px;font-size:13px;color:var(--muted-foreground)}.ds-count{display:flex;align-items:baseline;gap:12px}.ds-count b{font-size:34px;font-weight:800;font-stretch:68%;letter-spacing:-.015em;line-height:1}.ds-count span{font-size:13px;line-height:1.35;color:var(--muted-foreground)}"
+    },
+    {
+      "name": "Pin Key",
+      "kind": "custom",
+      "refersTo": "pin-2-4",
+      "description": "The five pin steps and the pinhole note; the only shell surface that shows pin colours.",
+      "html": "<ul class=\"ds-pinkey\"><li><svg width=\"24\" height=\"24\"><circle cx=\"12\" cy=\"12\" r=\"3.36\" fill=\"#FFFFFF\" stroke=\"#1A1A1A\"/></svg>1</li><li><svg width=\"24\" height=\"24\"><circle cx=\"12\" cy=\"12\" r=\"4.7\" fill=\"#F4C430\" stroke=\"#1A1A1A\"/></svg>2–4</li><li><svg width=\"24\" height=\"24\"><circle cx=\"12\" cy=\"12\" r=\"6.27\" fill=\"#F08A24\" stroke=\"#1A1A1A\"/></svg>5–9</li><li><svg width=\"24\" height=\"24\"><circle cx=\"12\" cy=\"12\" r=\"8.06\" fill=\"#D62828\" stroke=\"#1A1A1A\"/></svg>10–24</li><li><svg width=\"24\" height=\"24\"><circle cx=\"12\" cy=\"12\" r=\"10.3\" fill=\"#8E1116\" stroke=\"#1A1A1A\"/></svg>25+</li></ul>",
+      "css": ":host{--ink:#1a1a1a;--paper:#f2efe4;--rule:#e2ddcb;--input:#cfc9b2;--muted-foreground:#5a5444;--map-land:#f2e7ae;--radius:0.4rem}.ds-pinkey{display:flex;gap:6px;list-style:none;margin:0;padding:0;font:600 12px/1.2 'Archivo Variable', Archivo, system-ui, sans-serif;color:var(--ink)}.ds-pinkey li{display:flex;flex-direction:column;align-items:center;gap:4px;width:56px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Pin Wall",
+    "overview": "mapbR is a pinboard hung over a printed street atlas. The basemap is the atlas: pale block-yellow land, flat blue water, sage parks, white streets, an A–H / 1–6 margin grid, and condensed, widely tracked capitals for places. Over it, every location active at the current minute is a pushpin, and the hour before leaves a trail of pinholes. The shell around the map is plain ink on white, ruled like the frame of a printed page, so the atlas and the pins carry all the colour.\n\nDensity is that of a reference sheet, not a dashboard: one huge condensed clock, one count, a five-step pin key, a short ranked list of grid squares, and a 24-hour histogram along the bottom. Numbers are set in condensed Archivo with tabular figures and update in place. The one authored motion is the pin drop; everything else either holds still or moves only to keep a list in order.",
+    "keyCharacteristics": [
+      "Ink-on-white shell with 1px ink frame lines and warm hairline rules inside panels.",
+      "Printed-atlas basemap with its own palette and condensed Archivo map lettering.",
+      "Pin colours are data, quarantined to the map, the pin key and nothing else.",
+      "Condensed (68% width), extra-bold Archivo for every displayed number and the wordmark.",
+      "One signature motion: pins drop a few pixels with a tightening shadow."
+    ],
+    "rules": [
+      {
+        "name": "The Quarantine Rule",
+        "body": "Pin colours live only on the map and in the pin key. No button, badge, chart bar or state in the shell may use white-to-oxblood as a colour signal.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink Frame Rule",
+        "body": "The shell's outer seams (under the top bar, above the timeline, left of the legend, around sheets and map overlays) are 1px ink. Seams inside a panel are hairline rule. Two weights of line, never a third.",
+        "section": "colors"
+      },
+      {
+        "name": "The Atlas Cut Rule",
+        "body": "Condensed width (68%) is reserved for numbers the reader tracks, the wordmark and sheet titles. Sentences, buttons and labels stay at normal width.",
+        "section": "typography"
+      },
+      {
+        "name": "The Map Caps Rule",
+        "body": "Uppercase, widely tracked lettering (0.08–0.42em) is the atlas's own voice for place and water names on the map. Tracking grows with the size of the place: districts widest, neighbourhoods tightest. The shell sets its text in sentence case.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Frame Rule",
+        "body": "Nothing in the shell frame casts a shadow. Only objects lying on the map (overlays and pins) lift off it.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep the shell ink on white and let the atlas and pins supply colour.",
+      "**Do** use 1px ink for frame seams and hairline rule for seams inside a panel.",
+      "**Do** set every tracked number in condensed Archivo with tabular figures, and update it in place.",
+      "**Do** name places on the map in the atlas's tracked condensed capitals, haloed in the colour they sit on (land yellow, or water blue for water names).",
+      "**Do** name squares and pins from the neighbourhood scale first; leave the code chip alone when no place is near.",
+      "**Do** keep the pin drop as the only authored motion; anything else that moves does so to keep order, and reduced motion swaps instantly.",
+      "**Do** reference map squares by their atlas grid code (letter + number) wherever a location is listed."
+    ],
+    "donts": [
+      "**Don't** use pin colours (white, yellow, orange, red, oxblood) anywhere in the shell.",
+      "**Don't** put a dark basemap under the pins, or float the time slider or data form in a card over the map; they live in the frame.",
+      "**Don't** cast shadows from the shell frame; only map overlays and pins lift.",
+      "**Don't** draw pins as teardrop markers or icons; they are flat stroked discs.",
+      "**Don't** set sentences, buttons or labels in the condensed atlas cut."
+    ]
+  }
+}
