@@ -31,6 +31,9 @@ interface Props {
 maplibregl.setWorkerUrl(new URL(`${import.meta.env.BASE_URL}maplibre-gl-worker.mjs`, window.location.href).href)
 registerAtlasGlyphs()
 
+/** Longest the first pins wait for the basemap before dropping anyway. */
+const MAP_WAIT_MS = 2500
+
 interface Popup {
   pin: Pin
   lon: number
@@ -44,6 +47,9 @@ export function MapView({ ref, dataset, grid, places, districts, t, step, dropMs
   const mapRef = useRef<maplibregl.Map | null>(null)
   const layerRef = useRef<PinLayer | null>(null)
   const [popup, setPopup] = useState<Popup | null>(null)
+  // The wall is pinned onto a drawn map: pins wait for the basemap's first full render,
+  // or MAP_WAIT_MS at most, so a slow or failing tile server never leaves the page empty.
+  const [mapReady, setMapReady] = useState(false)
   const initial = useRef(initialView)
   const datasetRef = useRef(dataset)
 
@@ -86,6 +92,9 @@ export function MapView({ ref, dataset, grid, places, districts, t, step, dropMs
     mapRef.current = map
     layerRef.current = layer
     map.on('error', (e) => console.warn('[map]', e.error?.message ?? e))
+    const ready = () => setMapReady(true)
+    map.once('load', ready)
+    const readyTimer = window.setTimeout(ready, MAP_WAIT_MS)
     const onMove = (e: maplibregl.MapMouseEvent) => {
       const hit = layer.pick(e.point.x, e.point.y)
       map.getCanvas().style.cursor = hit ? 'pointer' : ''
@@ -112,6 +121,7 @@ export function MapView({ ref, dataset, grid, places, districts, t, step, dropMs
     map.on('click', onClick)
     map.on('move', onMapMove)
     return () => {
+      window.clearTimeout(readyTimer)
       layer.destroy()
       map.remove()
       mapRef.current = null
@@ -143,12 +153,12 @@ export function MapView({ ref, dataset, grid, places, districts, t, step, dropMs
     timing.current.dropMs = dropMs
   }, [dropMs])
   useEffect(() => {
-    if (!dataset) return
+    if (!dataset || !mapReady) return
     const first = timing.current.pinned !== dataset
     timing.current.pinned = dataset
     layerRef.current?.setWindow(t, step, first ? { dropMs: 520, stagger: 900 } : { dropMs: timing.current.dropMs, stagger: 60 })
     setPopup(null) // a popup describes one window; it closes when the window moves on
-  }, [t, step, dataset])
+  }, [t, step, dataset, mapReady])
 
   useEffect(() => {
     if (!popup) return
